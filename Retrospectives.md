@@ -13,3 +13,19 @@
 - responsible attitude to PRs
 - self-productivity
 - healthcare
+
+---
+
+# Sprint3
+---
+
+## What went well
+- team and teammate
+- brain-storming
+- collaboration 
+
+---
+## What needs improvement
+- time management 
+- responsible attitude to PRs
+- self-productivity
