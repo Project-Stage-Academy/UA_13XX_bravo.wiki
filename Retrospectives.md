@@ -29,3 +29,4 @@
 - time management 
 - responsible attitude to PRs
 - self-productivity
+- add `make` file for testing workflow (or common testing framework)
